@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "248238791710",
+    "project_id": "ece-community-app",
+    "storage_bucket": "ece-community-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248238791710:android:742d9c78b194170b81a20f",
+        "android_client_info": {
+          "package_name": "com.example.eceCommunityApplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo3pH7FZSacekfb2koZDXsmn33klDwOyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248238791710:android:475d49c592003d6b81a20f",
+        "android_client_info": {
+          "package_name": "com.example.ece_community_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo3pH7FZSacekfb2koZDXsmn33klDwOyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
